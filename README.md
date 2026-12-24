@@ -5,11 +5,11 @@ Hello there, I'm Oleg ![](https://user-images.githubusercontent.com/18350557/176
 Now i'm a student of School21 (Kazan campus)
 --------------------------------------------
 
-I am a beginner developer.
+Aspiring Go Backend Developer | School 21 student | Go, PostgreSQL, Linux
+
+Previously explored frontend development (2022), now focused on Go backend
 
 I am currently a student at School 21 (Kazan).
-
-I started my development career in 2022 with Anderson LAB as a Frontend developer, but we had to end our collaboration for a number of reasons beyond my control.
 
 * 🌍  I'm based in Russia, Nizhny Novgorod
 * 🧠  I'm currently learning Golang and PosstgeSQL
